@@ -63,7 +63,7 @@ jobs:
       - name: Create Release-As commit
         if: ${{ steps.override.outputs.release_as != '' }}
         run: |
-          if git log -1 --pretty=%B | grep -Fq "Release-As: ${{ steps.override.outputs.release_as }}"; then
+          if git log -1 --pretty=%B | grep -F "Release-As: ${{ steps.override.outputs.release_as }}" > /dev/null; then
             echo "Latest commit already carries Release-As: ${{ steps.override.outputs.release_as }}"
             exit 0
           fi
