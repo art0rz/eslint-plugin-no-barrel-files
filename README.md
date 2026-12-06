@@ -25,6 +25,8 @@ References:
 
 ## Install
 
+Requires Node.js 20 or 22 and newer. Your ESLint version may require a newer Node.js patch release.
+
 ```sh
 npm install --save-dev eslint-plugin-no-barrel-files
 ```
