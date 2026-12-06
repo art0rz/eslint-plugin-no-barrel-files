@@ -12,6 +12,18 @@
 
 * support ESLint 10 ([71dba90](https://github.com/art0rz/eslint-plugin-no-barrel-files/commit/71dba909c52504f2aa17497db5714624121486b2))
 
+## [3.0.0](https://github.com/art0rz/eslint-plugin-no-barrel-files/compare/eslint-plugin-no-barrel-files-v2.3.0...eslint-plugin-no-barrel-files-v3.0.0) (2026-12-06)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** the plugin requires Node.js 20 or Node.js 22 and newer.
+
+### Bug Fixes
+
+* **ci:** avoid early grep exit in release override ([52966f8](https://github.com/art0rz/eslint-plugin-no-barrel-files/commit/52966f813fa5bafc2b67b9dac7bce6bf9ecb7c85))
+* **deps:** update minimatch to v11 ([19df18b](https://github.com/art0rz/eslint-plugin-no-barrel-files/commit/19df18b33349140f308c27fd9a591532626ae080))
+
 ## [2.3.0](https://github.com/art0rz/eslint-plugin-no-barrel-files/compare/eslint-plugin-no-barrel-files-v2.2.0...eslint-plugin-no-barrel-files-v2.3.0) (2026-10-20)
 
 
